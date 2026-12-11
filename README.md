@@ -9,7 +9,7 @@ request: dubai-esim.com/whatsapp-calls-in-dubai
    │
    ▼  src/proxy.ts      looks up the host (map generated from sites/*.json)
    ▼  rewrite →         /dubai-esim/whatsapp-calls-in-dubai   (internal only, URL unchanged)
-   ▼  src/app/[site]/…  renders using sites/dubai-esim.json
+   ▼  src/app/[site]/…  renders using sites/dubai-esim.json.
 ```
 
 | Path | Purpose |
