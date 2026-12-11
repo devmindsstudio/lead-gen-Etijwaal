@@ -26,7 +26,7 @@ request: dubai-esim.com/whatsapp-calls-in-dubai
 
 ### SEO built in, for every site
 - Fully static HTML (SSG), with real 404s for unknown URLs
-- Self-referencing canonicals; `www` and `/<site-id>/…` paths 308-redirect to the clean URL
+- Self-referencing canonicals; `www` and `/<site-id>/…` paths 308-redirect to the clean URL.
 - Per-domain `robots.txt` and `sitemap.xml`
 - JSON-LD: WebSite, FAQPage, Article, BreadcrumbList
 - Auto-generated OG/Twitter share images and favicon in each site's brand colours
